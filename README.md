@@ -19,13 +19,13 @@
 
 ### 🚀 Featured projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**yamlgen**](https://github.com/pranaysamudrala/yamlgen) | Web app with an API that validates Kubernetes manifests (multi-document YAML, required fields, per-kind rules) in a Monaco editor | Next.js · TypeScript · MUI |
-| [**k8s-eks**](https://github.com/pranaysamudrala/k8s-eks) | Step-by-step runbook for a **PostgreSQL** cluster on EKS with the Crunchy Postgres Operator, EBS storage and an NLB | Kubernetes · EKS · Kustomize |
-| [**ResetPath**](https://github.com/pranaysamudrala/promptwars) | GenAI habit-change coach: 7-day plans, adaptive nudges, a 60-second urge reset. Ships with 66 self-check assertions | JavaScript · Gemini · Vercel |
-| [**ChefSync**](https://github.com/pranaysamudrala/promptwars-warmup) | AI meal planner with budget gauge, smart substitutions, kitchen timers and an offline demo mode | JavaScript · Gemini · Vercel |
-| [**bash-scripts**](https://github.com/pranaysamudrala/bash-scripts) | Install Docker in one command on Ubuntu/Debian or on Amazon Linux 2023/RHEL (detects the OS) | Bash · Docker |
+| Project | What it does | Stack | Demo |
+| --- | --- | --- | --- |
+| [**yamlgen**](https://github.com/pranaysamudrala/yamlgen) | Web app with an API that validates Kubernetes manifests (multi-document YAML, required fields, per-kind rules) in a Monaco editor | Next.js · TypeScript · MUI | [Live ↗](https://yamlgen.vercel.app) |
+| [**k8s-eks**](https://github.com/pranaysamudrala/k8s-eks) | Step-by-step runbook for a **PostgreSQL** cluster on EKS with the Crunchy Postgres Operator, EBS storage and an NLB | Kubernetes · EKS · Kustomize | – |
+| [**ResetPath**](https://github.com/pranaysamudrala/promptwars) | GenAI habit-change coach: 7-day plans, adaptive nudges, a 60-second urge reset. Ships with 66 self-check assertions | JavaScript · Gemini · Vercel | [Live ↗](https://promptwars-sigma.vercel.app) |
+| [**ChefSync**](https://github.com/pranaysamudrala/promptwars-warmup) | AI meal planner with budget gauge, smart substitutions, kitchen timers and an offline demo mode | JavaScript · Gemini · Vercel | [Live ↗](https://promptwars-warmup-chi.vercel.app) |
+| [**bash-scripts**](https://github.com/pranaysamudrala/bash-scripts) | Install Docker in one command on Ubuntu/Debian or on Amazon Linux 2023/RHEL (detects the OS) | Bash · Docker | – |
 
 ### 🛠️ Tech stack
 
