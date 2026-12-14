@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Pranay 👋</h1>
-<h3 align="center">Cloud & DevOps Engineer · Kubernetes · AWS · Building GenAI apps</h3>
+<h3 align="center">Cloud & DevOps Engineer · Kubernetes · AWS · Building, automating & managing reliable systems</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/pranaysamudrala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
