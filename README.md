@@ -13,7 +13,7 @@
 
 - ☁️ I deploy and run workloads on **Kubernetes (EKS)** and **AWS**: clusters, stateful databases, monitoring and the automation around them.
 - ⚙️ I build backends with **FastAPI** and front ends with **Next.js / TypeScript**.
-- 🤖 Lately I've been shipping **GenAI apps** on Google Gemini and Vercel serverless functions, with the API key kept server-side.
+- 🛠️ I automate infrastructure, monitoring and CI/CD so systems stay reliable, observable and easy to operate.
 - 🎓 B.Tech in Computer Science (AI & ML), class of 2024.
 - 📫 Open to **Cloud / DevOps / Platform engineering** roles. Reach me on [LinkedIn](https://linkedin.com/in/pranaysamudrala).
 
